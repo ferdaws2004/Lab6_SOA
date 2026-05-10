@@ -1,0 +1,14 @@
+[
+  {
+    "id": "1f886a51-581a-4bf0-ba1d-a44bcfab6ea7",
+    "name": "Ferdaws Saidi",
+    "email": "Ferdaws@example.com",
+    "password": "123456"
+  },
+  {
+    "id": "df40b1db-2620-45f8-a2b9-ffb6619d33b5",
+    "name": "Ferdaws Saidi",
+    "email": "ferdaws@example.com",
+    "password": "123456"
+  }
+]
